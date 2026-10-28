@@ -4,7 +4,7 @@ Predicting heart disease from the UCI Heart Disease dataset, using all four hosp
 
 The main goal was not to get the highest accuracy. Missing a sick patient is much worse than a false alarm, so most of the work goes into recall, precision and choosing the right decision threshold.
 
-Methods follow *Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow* (Aurélien Géron), mainly chapters 2, 3 and 7.
+Methods follow my learnings from *Hands-On Machine Learning with Scikit-Learn, Keras and TensorFlow* (Aurélien Géron)
 
 ## How to run
 
